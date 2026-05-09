@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Namana Kanchan | Software Engineer</title>
+    <meta
+      name="description"
+      content="Namana Kanchan builds internal platforms, distributed systems, and applied ML products. This portfolio emphasizes architecture, ownership, debugging, and execution proof."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="grid-overlay" aria-hidden="true"></div>
+
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="Go to homepage">
+          <span class="brand-mark">NK</span>
+          <span class="brand-copy">
+            <strong>Namana Kanchan</strong>
+            <small>software engineer / systems + product</small>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="#proof">Proof</a>
+          <a href="#work">Case Studies</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero section" id="home">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Not a personal-brand portfolio. A build log with taste.</p>
+            <h1>
+              I build software systems,
+              <span>and I can show how they work.</span>
+            </h1>
+            <p class="hero-text">
+              I am a software engineer with experience across internal platforms,
+              workflow automation, distributed systems, interpreters, graph pipelines,
+              and applied machine learning. This site is designed to make those claims
+              inspectable through architecture, ownership, debugging context, and
+              measurable outcomes.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#work">Open case studies</a>
+              <a class="button button-secondary" href="#proof">Why this is credible</a>
+            </div>
+
+            <dl class="signal-list">
+              <div>
+                <dt>Current profile</dt>
+                <dd>MS in Computer Software Engineering at ASU, CGPA 4.0/4.0, expected June 2026</dd>
+              </div>
+              <div>
+                <dt>Industry work</dt>
+                <dd>Altisource, Software Engineer, September 2021 to August 2024</dd>
+              </div>
+              <div>
+                <dt>Bias</dt>
+                <dd>Systems clarity, workflow reduction, practical reliability, human-readable architecture</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="hero-panel reveal" aria-label="Snapshot panel">
+            <div class="panel-header">
+              <span class="panel-title">proof.snapshot</span>
+              <span class="panel-status">verified from source material</span>
+            </div>
+
+            <div class="hero-matrix">
+              <article class="matrix-card">
+                <p class="matrix-label">Built in industry</p>
+                <strong>12 internal applications shipped</strong>
+                <span>Power Apps, Power Automate, SharePoint Online, Oracle HCM, SmartRecruiters, workflow-heavy systems</span>
+              </article>
+              <article class="matrix-card">
+                <p class="matrix-label">Built in academia</p>
+                <strong>Distributed systems, interpreters, graph analytics, ML retrieval</strong>
+                <span>Kafka, Kubernetes, ZooKeeper, RabbitMQ, ANTLR, FAISS, Neo4j, MRI neural fields</span>
+              </article>
+              <article class="matrix-card">
+                <p class="matrix-label">Hard-to-fake detail</p>
+                <strong>Failure modes, infra decisions, ownership boundaries</strong>
+                <span>This portfolio includes what broke, what I owned, and why specific designs were chosen.</span>
+              </article>
+            </div>
+
+            <div class="trace-console" aria-label="Developer summary">
+              <p><span>$</span> role</p>
+              <p>software engineer with product instinct and systems curiosity</p>
+              <p><span>$</span> strongest signal</p>
+              <p>comfortable moving from business workflow pain to technical implementation</p>
+              <p><span>$</span> secondary signal</p>
+              <p>can explain architecture, tradeoffs, and debugging without hand-waving</p>
+            </div>
+          </aside>
+        </section>
+
+        <section class="section proof" id="proof">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Credibility Layer</p>
+            <h2>What makes this portfolio read like a developer built it is not the styling. It is the evidence shape.</h2>
+          </div>
+
+          <div class="proof-grid">
+            <article class="proof-card reveal">
+              <span>Execution</span>
+              <h3>Real software shipped in production</h3>
+              <p>At Altisource, I built and deployed 12 internal tools. Resume versions indicate a 25% productivity gain and 40% reduction in processing time through automation-heavy workflows.</p>
+            </article>
+            <article class="proof-card reveal">
+              <span>Ownership</span>
+              <h3>Specific technical responsibility</h3>
+              <p>RideShare report explicitly attributes ZooKeeper slave leader election to me. Otter project contribution notes explicitly attribute function declaration, function calls, return handling, and scope management to me.</p>
+            </article>
+            <article class="proof-card reveal">
+              <span>Mechanism</span>
+              <h3>Architecture over adjectives</h3>
+              <p>Instead of saying I know distributed systems, I show master/slave workers, persistent read and write queues, sync queues, dual Kafka listeners, graph projections, and coordinate-based MRI models.</p>
+            </article>
+            <article class="proof-card reveal">
+              <span>Debugging</span>
+              <h3>Failure analysis is visible</h3>
+              <p>The graph analytics case study includes concrete debugging: Neo4j listen-address issues, GDS and Java version mismatch, transaction memory exhaustion, datetime parsing errors, and Kafka connector permission failures.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section work" id="work">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Case Studies</p>
+            <h2>Projects are organized as engineering artifacts: problem, architecture, ownership, and what I learned under constraints.</h2>
+          </div>
+
+          <div class="work-layout">
+            <div class="project-list">
+              <article
+                class="project-card reveal is-selected"
+                data-project-title="Real-Time Graph Analytics System"
+                data-project-type="Distributed Systems / Streaming"
+                data-project-stack="Neo4j, Docker, Kafka, Kubernetes, Graph Data Science, Python"
+                data-project-proof="Built around March 2022 NYC taxi data. Loaded 261 location nodes and 7.2 million trip relationships. Achieved under 2-second ingestion visibility and full marks on both project phases."
+                data-project-architecture="Producer -> Kafka -> Kafka Connect -> Neo4j. Phase 1 used Dockerized Neo4j plus PageRank and shortest path graph projections. Phase 2 added Minikube, Zookeeper, dual Kafka listeners, Helm-based Neo4j deployment, and connector-based streaming writes."
+                data-project-ownership="Designed the graph schema, data loader, Docker and Neo4j configuration, algorithm execution flow, Kubernetes setup, Kafka integration, and end-to-end pipeline validation."
+                data-project-debugging="Resolved Neo4j listen-address misconfiguration, Java and GDS version mismatch, transaction memory exhaustion during import, datetime parsing failures, and Kafka connector plugin ownership issues."
+              >
+                <div class="project-topline">
+                  <span class="project-kind">Distributed Systems / Streaming</span>
+                  <span class="project-id">01</span>
+                </div>
+                <h3>Real-Time Graph Analytics System</h3>
+                <p>
+                  Modeled NYC taxi trips as a live graph and evolved the system from a
+                  single-machine Neo4j setup into a streaming pipeline running with Kafka
+                  and Kubernetes.
+                </p>
+                <ul class="project-points">
+                  <li>PageRank and shortest-path analytics on graph-projected transportation data</li>
+                  <li>7.2 million relationships loaded with batched transactions after memory failures</li>
+                  <li>Under 2-second data visibility from produced event to queryable graph state</li>
+                </ul>
+              </article>
+
+              <article
+                class="project-card reveal"
+                data-project-title="RideShare Mini DBaaS"
+                data-project-type="Distributed Systems / Fault Tolerance"
+                data-project-stack="Python, Flask, Docker, RabbitMQ, Apache ZooKeeper, AWS"
+                data-project-proof="Course report states the project implemented a fault-tolerant, highly available DBaaS. Contribution notes explicitly assign ZooKeeper slave leader election to me."
+                data-project-architecture="Users and rides services talk to a DB orchestrator. Writes go through master via writeQ. Reads go through slaves via readQ. syncQ propagates writes for eventual consistency. ZooKeeper watches ephemeral slave znodes and triggers new slave creation on failure. Docker SDK handles worker lifecycle and autoscaling."
+                data-project-ownership="Owned ZooKeeper-based slave leader election and participated in the broader orchestrator design. Resume versions also attribute crash APIs, autoscaling behavior, and worker management knowledge to the project."
+                data-project-debugging="The report documents issues around missing orchestrator APIs, worker-list syntax failures, kill-delay behavior during old-slave shutdown, and the difficulty of data replication and leader election."
+              >
+                <div class="project-topline">
+                  <span class="project-kind">Fault Tolerance / DBaaS</span>
+                  <span class="project-id">02</span>
+                </div>
+                <h3>RideShare Mini DBaaS</h3>
+                <p>
+                  A master/slave database orchestration layer for a ride-sharing system,
+                  built around queue-based reads and writes, failure recovery, and autoscaling.
+                </p>
+                <ul class="project-points">
+                  <li>Persistent `readQ`, `writeQ`, and `syncQ` queues for reliable operations</li>
+                  <li>Ephemeral ZooKeeper znodes used to detect slave failure and trigger replacement</li>
+                  <li>Dynamic scaling every 2 minutes using Docker SDK and timer-based orchestration</li>
+                </ul>
+              </article>
+
+              <article
+                class="project-card reveal"
+                data-project-title="Otter Programming Language"
+                data-project-type="Language Tooling / Interpreter"
+                data-project-stack="Java, ANTLR, JUnit"
+                data-project-proof="Project repo and contribution notes confirm my work on grammar for function calls plus interpreter support for function declaration, function invocation, return values, and scope handling."
+                data-project-architecture="ANTLR grammar defines declarations, assignments, control flow, loops, booleans, ternary expressions, functions, and returns. The interpreter walks the parse tree using visitor methods and manages variable and function maps across global and function scopes."
+                data-project-ownership="Owned function declaration and call handling, parameter passing, return propagation, and sample programs such as `evenOdd.otter`. Resume source also claims strong test coverage and low parse latency."
+                data-project-debugging="The technical challenge here was scope correctness: passing arguments across function boundaries, isolating local context, and correctly propagating return values back to callers."
+              >
+                <div class="project-topline">
+                  <span class="project-kind">Language Tooling / Interpreter</span>
+                  <span class="project-id">03</span>
+                </div>
+                <h3>Otter Programming Language</h3>
+                <p>
+                  A small interpreted language built in Java with ANTLR, designed to support
+                  functions, loops, conditionals, booleans, ternaries, and custom syntax.
+                </p>
+                <ul class="project-points">
+                  <li>Grammar includes `action`, `check`, `aslongas`, `for`, `return`, and ternary handling</li>
+                  <li>Visitor-based evaluation with function and variable maps</li>
+                  <li>Clear authorship trail for the function system and scope mechanics</li>
+                </ul>
+              </article>
+
+              <article
+                class="project-card reveal"
+                data-project-title="Persona Lens"
+                data-project-type="Applied ML / Search"
+                data-project-stack="Python, Flask, React, FAISS, SentenceTransformers, GitHub REST API, Docker"
+                data-project-proof="Resume states the system mined and normalized data from 10,000+ GitHub users, produced NLP embeddings, indexed them in FAISS, and evaluated retrieval with Precision@k, Recall, and MRR."
+                data-project-architecture="GitHub profile and repository ingestion -> cleaning and normalization -> semantic embeddings with `all-MiniLM-L6-v2` -> FAISS vector index -> Flask and React interface for natural-language search and retrieval."
+                data-project-ownership="Designed and built the data mining and ML pipeline, feature engineering flow, retrieval layer, and deployed interface."
+                data-project-debugging="The real engineering signal here is pipeline shape: ingestion quality, normalization discipline, retrieval metrics, and keeping search latency low enough for interactive use."
+              >
+                <div class="project-topline">
+                  <span class="project-kind">Applied ML / Search</span>
+                  <span class="project-id">04</span>
+                </div>
+                <h3>Persona Lens</h3>
+                <p>
+                  A semantic candidate and repository search system built on GitHub data,
+                  vector embeddings, and retrieval metrics rather than simple keyword matching.
+                </p>
+                <ul class="project-points">
+                  <li>Processed 10,000+ user profiles and repositories</li>
+                  <li>FAISS-based sub-second retrieval backed by semantic vectors</li>
+                  <li>Evaluated with Precision@k, Recall, and MRR instead of just demo output</li>
+                </ul>
+              </article>
+
+              <article
+                class="project-card reveal"
+                data-project-title="4D Implicit Neural Representation for Longitudinal Brain MRI"
+                data-project-type="Research / Neural Fields"
+                data-project-stack="Python, OASIS-2, coordinate MLPs, Fourier encoding, mixed precision training"
+                data-project-proof="Project report defines a continuous MRI representation f(x, y, z, t), compares subject-specific and shared multi-subject INR variants, and evaluates with PSNR and SSIM against interpolation baselines."
+                data-project-architecture="Longitudinal MRI preprocessing -> rigid registration, normalization, isotropic resampling -> interpolation baselines -> INR v1 per-subject model -> INR v2 shared model with subject embeddings -> quantitative and slice-wise evaluation."
+                data-project-ownership="Group project, but the extracted source material is strong enough to describe the technical problem correctly: continuous-time reconstruction instead of scan-by-scan modeling."
+                data-project-debugging="The hard part here is not UI. It is modeling temporal continuity under irregular scan intervals while preserving structural consistency and keeping training feasible on high-resolution volumetric data."
+              >
+                <div class="project-topline">
+                  <span class="project-kind">Research / Neural Fields</span>
+                  <span class="project-id">05</span>
+                </div>
+                <h3>4D Implicit Neural Representation for Longitudinal Brain MRI</h3>
+                <p>
+                  A continuous spatiotemporal MRI reconstruction project that treats time
+                  as a modeled dimension rather than a discrete sequence of scans.
+                </p>
+                <ul class="project-points">
+                  <li>Compared nearest, linear, and cubic interpolation against INR models</li>
+                  <li>Used subject embeddings to capture inter-subject variation in the shared model</li>
+                  <li>Evaluated with PSNR and SSIM plus qualitative slice inspection</li>
+                </ul>
+              </article>
+            </div>
+
+            <aside class="inspector reveal" aria-live="polite">
+              <div class="panel-header">
+                <span class="panel-title">case-study.inspector</span>
+                <span class="panel-status">selected</span>
+              </div>
+
+              <div class="inspector-block">
+                <p class="inspector-label">Project</p>
+                <h3 id="inspector-title">Real-Time Graph Analytics System</h3>
+              </div>
+
+              <div class="inspector-block">
+                <p class="inspector-label">Type + Stack</p>
+                <p id="inspector-type">Distributed Systems / Streaming</p>
+                <p id="inspector-stack">Neo4j, Docker, Kafka, Kubernetes, Graph Data Science, Python</p>
+              </div>
+
+              <div class="inspector-block">
+                <p class="inspector-label">Proof</p>
+                <p id="inspector-proof">
+                  Built around March 2022 NYC taxi data. Loaded 261 location nodes and
+                  7.2 million trip relationships. Achieved under 2-second ingestion
+                  visibility and full marks on both project phases.
+                </p>
+              </div>
+
+              <div class="inspector-block">
+                <p class="inspector-label">Architecture</p>
+                <p id="inspector-architecture">
+                  Producer -> Kafka -> Kafka Connect -> Neo4j. Phase 1 used Dockerized
+                  Neo4j plus PageRank and shortest path graph projections. Phase 2 added
+                  Minikube, Zookeeper, dual Kafka listeners, Helm-based Neo4j deployment,
+                  and connector-based streaming writes.
+                </p>
+              </div>
+
+              <div class="inspector-block">
+                <p class="inspector-label">What I Owned</p>
+                <p id="inspector-ownership">
+                  Designed the graph schema, data loader, Docker and Neo4j configuration,
+                  algorithm execution flow, Kubernetes setup, Kafka integration, and
+                  end-to-end pipeline validation.
+                </p>
+              </div>
+
+              <div class="inspector-block">
+                <p class="inspector-label">Debugging Notes</p>
+                <p id="inspector-debugging">
+                  Resolved Neo4j listen-address misconfiguration, Java and GDS version
+                  mismatch, transaction memory exhaustion during import, datetime parsing
+                  failures, and Kafka connector plugin ownership issues.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section experience" id="experience">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Industry Experience</p>
+            <h2>My professional work is less flashy than my class projects, but it is where I learned how software gets adopted and maintained.</h2>
+          </div>
+
+          <div class="history reveal">
+            <article class="history-item">
+              <div class="history-marker">
+                <span>2021 -> 2024</span>
+              </div>
+              <div class="history-body">
+                <h3>Altisource / Software Engineer</h3>
+                <p>
+                  Built internal workflow systems on Microsoft Power Platform and worked
+                  across the full SDLC: requirement gathering, design, implementation,
+                  testing, deployment, and product support.
+                </p>
+                <ul>
+                  <li>Developed and deployed 12 applications, with one resume version citing 25% productivity improvement and 40% faster processing</li>
+                  <li>Built systems for internal job posting, business impact analysis, leave management, appraisal, intranet, and document review automation</li>
+                  <li>Integrated approval logic, auto-status updates, REST APIs, Oracle HCM, SmartRecruiters, SharePoint Online, and Power Automate flows</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="history-item">
+              <div class="history-marker">
+                <span>2021</span>
+              </div>
+              <div class="history-body">
+                <h3>EOX Vantage / RPA Intern</h3>
+                <p>
+                  Worked on automation, OCR-assisted document flows, and Talend ETL jobs.
+                  This is where I first started thinking of software as an operational multiplier.
+                </p>
+                <ul>
+                  <li>Automated 15+ workflows with UiPath, with one resume version claiming 20 hours saved per week</li>
+                  <li>Used OCR-based extraction to improve data handling efficiency</li>
+                  <li>Built ETL jobs with `tMap`, `tFilterRow`, `tSortRow`, `tReplace`, `tAggregateRow`, and `tUnite`</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section principles" id="principles">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Design Intent</p>
+            <h2>This portfolio is intentionally engineered to feel like a software person made it, not a generic creator template.</h2>
+          </div>
+
+          <div class="principles-grid">
+            <article class="principle-card reveal">
+              <span>01</span>
+              <h3>Evidence first</h3>
+              <p>The layout prioritizes proof, authorship, and system mechanics before personality copy.</p>
+            </article>
+            <article class="principle-card reveal">
+              <span>02</span>
+              <h3>Readable structure</h3>
+              <p>The interface uses a debug-panel and inspector pattern because engineers read by drilling into state, not by consuming marketing sections.</p>
+            </article>
+            <article class="principle-card reveal">
+              <span>03</span>
+              <h3>Concrete language</h3>
+              <p>Claims are backed with nouns that are difficult to fabricate casually: ephemeral znodes, graph projections, FAISS indexes, visitor methods, PSNR, SSIM, dual listeners.</p>
+            </article>
+            <article class="principle-card reveal">
+              <span>04</span>
+              <h3>Vibe with rigor</h3>
+              <p>It still has a strong point of view visually, but the visual system supports credibility instead of covering for its absence.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section contact" id="contact">
+          <div class="contact-panel reveal">
+            <div>
+              <p class="eyebrow">Contact</p>
+              <h2>If you want someone who can move between business systems, backend logic, infrastructure, and product judgment, contact me.</h2>
+            </div>
+
+            <div class="contact-actions">
+              <a class="button button-primary" href="mailto:nnolas76@asu.edu">
+                nnolas76@asu.edu
+              </a>
+              <a class="button button-secondary" href="https://www.linkedin.com/in/namanakanchan-583ab3193" target="_blank" rel="noreferrer">
+                LinkedIn
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Namana Kanchan | Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Namana Kanchan, a software engineer building internal platforms, full-stack systems, and applied AI products."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="grid-overlay" aria-hidden="true"></div>
+
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="Go to homepage">
+          <span class="brand-mark">NK</span>
+          <span class="brand-copy">
+            <strong>Namana Kanchan</strong>
+            <small>software engineer / systems-minded builder</small>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#principles">Principles</a>
+          <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero section" id="home">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Built for engineering roles, not content marketing.</p>
+            <h1>
+              I design and ship
+              <span>software systems people actually depend on.</span>
+            </h1>
+            <p class="hero-text">
+              I work across internal platforms, workflow automation, backend services,
+              distributed systems, and product prototypes. The common thread is not a
+              framework. It is turning messy requirements into dependable software with
+              clear behavior.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#work">Inspect projects</a>
+              <a class="button button-secondary" href="#experience">Read execution history</a>
+            </div>
+
+            <dl class="signal-list">
+              <div>
+                <dt>Current role</dt>
+                <dd>Software Engineer at Altisource since September 2021</dd>
+              </div>
+              <div>
+                <dt>Bias</dt>
+                <dd>Workflow reliability, system clarity, product usefulness</dd>
+              </div>
+              <div>
+                <dt>Range</dt>
+                <dd>Power Platform, FastAPI, Kotlin, Node, Postgres, Kafka, Kubernetes</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="hero-panel reveal" aria-label="Engineer dashboard">
+            <div class="panel-header">
+              <span class="panel-title">engineer.snapshot</span>
+              <span class="panel-status">stable</span>
+            </div>
+
+            <div class="hero-matrix">
+              <article class="matrix-card">
+                <p class="matrix-label">Primary mode</p>
+                <strong>Build systems from ambiguity</strong>
+                <span>requirements -> architecture -> implementation -> support</span>
+              </article>
+              <article class="matrix-card">
+                <p class="matrix-label">Production lens</p>
+                <strong>Internal tools with operational consequences</strong>
+                <span>approvals, routing, status automation, process reduction</span>
+              </article>
+              <article class="matrix-card">
+                <p class="matrix-label">Secondary lane</p>
+                <strong>Research and applied AI</strong>
+                <span>graph analytics, MRI reconstruction, AI companion products</span>
+              </article>
+            </div>
+
+            <div class="trace-console" aria-label="Terminal style summary">
+              <p><span>$</span> whoami</p>
+              <p>software engineer with product instincts</p>
+              <p><span>$</span> focus --today</p>
+              <p>make complex workflows usable and deterministic</p>
+              <p><span>$</span> differentiator</p>
+              <p>comfortable in enterprise tooling and deeper systems work</p>
+            </div>
+          </aside>
+        </section>
+
+        <section class="band reveal" aria-label="Engineering summary">
+          <div class="band-item">
+            <span>Execution</span>
+            <p>Owns work from problem framing through deployment and support.</p>
+          </div>
+          <div class="band-item">
+            <span>Design Taste</span>
+            <p>Prefers intentional interfaces that expose structure instead of hiding it.</p>
+          </div>
+          <div class="band-item">
+            <span>Engineering Style</span>
+            <p>Build around constraints, traceability, and practical adoption.</p>
+          </div>
+        </section>
+
+        <section class="section work" id="work">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Selected Work</p>
+            <h2>Projects are presented like systems: problem, constraints, architecture, output.</h2>
+          </div>
+
+          <div class="work-toolbar reveal" role="tablist" aria-label="Project filters">
+            <button class="filter-chip is-active" type="button" data-filter="all">All</button>
+            <button class="filter-chip" type="button" data-filter="product">Product</button>
+            <button class="filter-chip" type="button" data-filter="systems">Systems</button>
+            <button class="filter-chip" type="button" data-filter="research">Research</button>
+          </div>
+
+          <div class="work-layout">
+            <div class="project-list">
+              <article
+                class="project-card reveal is-selected"
+                data-filter-tags="product ai"
+                data-project-title="MenoWell"
+                data-project-type="Product / Applied AI"
+                data-project-stack="Kotlin, FastAPI, Android, AI-assisted companion flows"
+                data-project-focus="Built an empathy-first menopause companion with continuity, safety cues, check-ins, and long-term profile memory."
+                data-project-architecture="Mobile client -> FastAPI services -> auth, chat, profiles, letters, mood-signal workflows."
+              >
+                <div class="project-topline">
+                  <span class="project-kind">Product / AI</span>
+                  <span class="project-id">01</span>
+                </div>
+                <h3>MenoWell</h3>
+                <p>
+                  A Kotlin Android app paired with FastAPI services for an AI companion
+                  centered on trust, continuity, and emotionally sensitive interactions.
+                </p>
+                <ul class="project-points">
+                  <li>Designed around user memory, check-ins, letters, and profile continuity</li>
+                  <li>Structured backend endpoints for auth, chat, profiles, and care workflows</li>
+                  <li>Framed AI behavior around safety and human context, not novelty</li>
+                </ul>
+              </article>
+
+              <article
+                class="project-card reveal"
+                data-filter-tags="product"
+                data-project-title="SkillForge"
+                data-project-type="Product / Full Stack"
+                data-project-stack="Node.js, Express, PostgreSQL, matching logic, styled frontend"
+                data-project-focus="Built a skill graph platform around discoverability, vouching, and complement-based matching."
+                data-project-architecture="Client UI -> Express API -> Postgres models -> match recomputation and trust rules."
+              >
+                <div class="project-topline">
+                  <span class="project-kind">Product / Full Stack</span>
+                  <span class="project-id">02</span>
+                </div>
+                <h3>SkillForge</h3>
+                <p>
+                  A full-stack skill graph platform with authentication, XP progression,
+                  matching logic, and social trust constraints.
+                </p>
+                <ul class="project-points">
+                  <li>Implemented complement matching with recomputation-aware backend flow</li>
+                  <li>Added JWT auth, skill edges, vouch logic, and profile progression</li>
+                  <li>Treated interaction design as part of product differentiation, not decoration</li>
+                </ul>
+              </article>
+
+              <article
+                class="project-card reveal"
+                data-filter-tags="systems"
+                data-project-title="Real-Time Graph Analytics System"
+                data-project-type="Systems / Streaming"
+                data-project-stack="Neo4j, Docker, Kafka, Kubernetes, graph algorithms"
+                data-project-focus="Modeled NYC taxi trips as a live graph and validated ingestion plus graph analysis at streaming scale."
+                data-project-architecture="Kafka ingestion -> graph updates -> Neo4j / GDS queries -> analytics visibility within seconds."
+              >
+                <div class="project-topline">
+                  <span class="project-kind">Systems / Streaming</span>
+                  <span class="project-id">03</span>
+                </div>
+                <h3>Real-Time Graph Analytics System</h3>
+                <p>
+                  A streaming graph analytics pipeline using Neo4j, Kafka, Docker, and
+                  Kubernetes to compute PageRank and shortest paths on live trip data.
+                </p>
+                <ul class="project-points">
+                  <li>Containerized graph infrastructure for repeatable deployment</li>
+                  <li>Used Kubernetes orchestration and Kafka-based ingestion pipelines</li>
+                  <li>Validated fast end-to-end graph visibility under continuous updates</li>
+                </ul>
+              </article>
+
+              <article
+                class="project-card reveal"
+                data-filter-tags="systems"
+                data-project-title="RideShare Mini DBaaS"
+                data-project-type="Systems / Fault Tolerance"
+                data-project-stack="Docker, RabbitMQ, Zookeeper, orchestrated workers"
+                data-project-focus="Built a database orchestration layer with replication, autoscaling behavior, and failover logic."
+                data-project-architecture="Read/write queues -> master/slave workers -> Zookeeper election -> demand-based scaling."
+              >
+                <div class="project-topline">
+                  <span class="project-kind">Systems / Fault Tolerance</span>
+                  <span class="project-id">04</span>
+                </div>
+                <h3>RideShare Mini DBaaS</h3>
+                <p>
+                  A fault-tolerant orchestration layer for a rideshare database system with
+                  queue-driven coordination and recovery behavior.
+                </p>
+                <ul class="project-points">
+                  <li>Implemented asynchronous replication and eventual consistency patterns</li>
+                  <li>Scaled workers based on traffic shape instead of fixed allocation</li>
+                  <li>Handled recovery through Zookeeper-assisted failover and election flow</li>
+                </ul>
+              </article>
+
+              <article
+                class="project-card reveal"
+                data-filter-tags="research"
+                data-project-title="4D Implicit Neural Representation for Brain MRI"
+                data-project-type="Research / ML"
+                data-project-stack="OASIS-2 data, implicit neural representations, temporal reconstruction"
+                data-project-focus="Explored continuous spatiotemporal MRI modeling rather than discrete scan-by-scan reconstruction."
+                data-project-architecture="Longitudinal MRI samples -> INR training variants -> interpolation and consistency comparison."
+              >
+                <div class="project-topline">
+                  <span class="project-kind">Research / ML</span>
+                  <span class="project-id">05</span>
+                </div>
+                <h3>4D Implicit Neural Representation for Brain MRI</h3>
+                <p>
+                  A research effort studying subject-specific and shared INRs for continuous
+                  reconstruction across longitudinal MRI sequences.
+                </p>
+                <ul class="project-points">
+                  <li>Worked with OASIS-2 longitudinal MRI data</li>
+                  <li>Compared temporal interpolation against INR-based approaches</li>
+                  <li>Focused on structural consistency across time rather than isolated frames</li>
+                </ul>
+              </article>
+
+              <article
+                class="project-card reveal"
+                data-filter-tags="research"
+                data-project-title="Image Retrieval Using Image Caption"
+                data-project-type="Research / Vision + Language"
+                data-project-stack="CNN features, captioning concepts, semantic retrieval"
+                data-project-focus="Approached retrieval through semantic text alignment instead of only low-level image similarity."
+                data-project-architecture="Image features + generated language representations -> text similarity -> semantically aligned retrieval."
+              >
+                <div class="project-topline">
+                  <span class="project-kind">Research / Vision</span>
+                  <span class="project-id">06</span>
+                </div>
+                <h3>Image Retrieval Using Image Caption</h3>
+                <p>
+                  An academic project connecting visual features and caption semantics to
+                  retrieve meaningfully related images.
+                </p>
+                <ul class="project-points">
+                  <li>Combined CNN-style visual representation with language-centric matching</li>
+                  <li>Used caption semantics to reduce the gap between appearance and meaning</li>
+                  <li>Framed retrieval quality around relevance, not just pixel-level likeness</li>
+                </ul>
+              </article>
+            </div>
+
+            <aside class="inspector reveal" aria-live="polite">
+              <div class="panel-header">
+                <span class="panel-title">project.inspector</span>
+                <span class="panel-status">selected</span>
+              </div>
+
+              <div class="inspector-block">
+                <p class="inspector-label">Project</p>
+                <h3 id="inspector-title">MenoWell</h3>
+              </div>
+
+              <div class="inspector-grid">
+                <div class="inspector-block">
+                  <p class="inspector-label">Type</p>
+                  <p id="inspector-type">Product / Applied AI</p>
+                </div>
+                <div class="inspector-block">
+                  <p class="inspector-label">Stack</p>
+                  <p id="inspector-stack">Kotlin, FastAPI, Android, AI-assisted companion flows</p>
+                </div>
+              </div>
+
+              <div class="inspector-block">
+                <p class="inspector-label">Focus</p>
+                <p id="inspector-focus">
+                  Built an empathy-first menopause companion with continuity, safety cues,
+                  check-ins, and long-term profile memory.
+                </p>
+              </div>
+
+              <div class="inspector-block">
+                <p class="inspector-label">Architecture</p>
+                <p id="inspector-architecture">
+                  Mobile client -> FastAPI services -> auth, chat, profiles, letters,
+                  mood-signal workflows.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section experience" id="experience">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Execution History</p>
+            <h2>The strongest signal in my background is shipping software that has to hold up in real workflows.</h2>
+          </div>
+
+          <div class="history reveal">
+            <article class="history-item">
+              <div class="history-marker">
+                <span>2021 -> now</span>
+              </div>
+              <div class="history-body">
+                <h3>Altisource / Software Engineer</h3>
+                <p>
+                  Worked across requirement gathering, technical design, development,
+                  deployment, testing, and support for internal workflow systems.
+                </p>
+                <ul>
+                  <li>Built business applications with Power Apps, SharePoint Online, and Power Automate</li>
+                  <li>Delivered systems for appraisal, leave, document review, internal job posting, and business impact analysis</li>
+                  <li>Reduced operational friction through approval routing, auto-state transitions, and process automation</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="history-item">
+              <div class="history-marker">
+                <span>2021</span>
+              </div>
+              <div class="history-body">
+                <h3>EOX Vantage / RPA Intern</h3>
+                <p>
+                  Early exposure to automation engineering through UiPath, Hyperscience,
+                  and Talend ETL workflows.
+                </p>
+                <ul>
+                  <li>Worked with RPA and document-processing pipelines</li>
+                  <li>Built Talend jobs with filtering, mapping, and aggregation components</li>
+                  <li>Learned to treat software as an operational multiplier, not just a deliverable</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section principles" id="principles">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Working Principles</p>
+            <h2>I want the portfolio itself to show how I think: structured, opinionated, and traceable.</h2>
+          </div>
+
+          <div class="principles-grid">
+            <article class="principle-card reveal">
+              <span>01</span>
+              <h3>Useful over ornamental</h3>
+              <p>Interfaces should communicate system reality. Visual polish matters, but only after clarity.</p>
+            </article>
+            <article class="principle-card reveal">
+              <span>02</span>
+              <h3>Architecture is product behavior</h3>
+              <p>Reliability, workflow shape, latency, and data flow are part of user experience.</p>
+            </article>
+            <article class="principle-card reveal">
+              <span>03</span>
+              <h3>Range with a center</h3>
+              <p>I move across enterprise tooling, full-stack builds, systems work, and ML without losing focus on delivery.</p>
+            </article>
+            <article class="principle-card reveal">
+              <span>04</span>
+              <h3>Evidence beats adjectives</h3>
+              <p>The site prioritizes mechanisms, constraints, and execution history over generic self-description.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section contact" id="contact">
+          <div class="contact-panel reveal">
+            <div>
+              <p class="eyebrow">Contact</p>
+              <h2>If you want an engineer who can work close to users and still reason deeply about systems, reach out.</h2>
+            </div>
+
+            <div class="contact-actions">
+              <a class="button button-primary" href="mailto:namana79kanchan@gmail.com">
+                namana79kanchan@gmail.com
+              </a>
+              <a class="button button-secondary" href="https://github.com/your-username" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a class="button button-secondary" href="https://linkedin.com/in/your-linkedin" target="_blank" rel="noreferrer">
+                LinkedIn
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
