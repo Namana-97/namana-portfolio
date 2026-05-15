@@ -11,9 +11,9 @@ export function ExperienceSection() {
         <div className="section-heading-row">
           <h2 className="section-title">Experience</h2>
           <p className="section-note">
-            My professional experience is strongest in internal tools and workflow automation. The
-            backend and systems story I want to be judged on sits mainly in the featured project
-            work.
+            My professional experience includes shipping internal business applications, workflow
+            automations, dashboards, and process integrations. The featured projects add the
+            backend and distributed-systems depth on top of that foundation.
           </p>
         </div>
       </Reveal>

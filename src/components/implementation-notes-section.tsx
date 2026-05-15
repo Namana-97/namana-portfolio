@@ -11,9 +11,9 @@ export function ImplementationNotesSection() {
         <div className="section-heading-row">
           <h2 className="section-title">How to read the work</h2>
           <p className="section-note">
-            Read this first if you're evaluating me for backend roles. It explains where the
-            backend and systems work really sits, and where my full-time experience fits into the
-            picture.
+            Read this first if you're evaluating me for backend roles. It explains how the
+            professional Power Platform and application-delivery work connects to the backend and
+            systems-heavy project work.
           </p>
         </div>
       </Reveal>

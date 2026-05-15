@@ -65,12 +65,12 @@ export const hero = {
   title:
     "Graduate software engineer drawn to hard systems problems, focused on backend and distributed systems with project work in retrieval/search and applied ML/NLP.",
   intro:
-    "I spent three years building internal tools and workflow automation at Altisource. The backend and systems work I care most about shows up in the projects here, especially the ones built around queues, worker coordination, graph ingestion, retrieval pipelines, and application state.",
+    "I spent three years at Altisource designing, developing, and deploying internal business applications, workflow automations, dashboards, and process integrations using Microsoft Power Platform. The backend and systems work I care most about still shows up most clearly in the projects here, especially the ones built around queues, worker coordination, graph ingestion, retrieval pipelines, and application state.",
   note: "If you're hiring for a backend role, start with RideShare, GraphAnalytics, and Persona Lens.",
   evidenceStrip: [
     {
       label: "At work",
-      text: "Altisource from 2021 to 2024, focused on internal tools, workflow automation, documentation, delivery support, and mentoring inside Agile teams.",
+      text: "Altisource from 2021 to 2024, building Power Apps applications, Power Automate workflows, dashboards, Jira and SharePoint process support, documentation, and stakeholder-facing improvements inside Agile teams.",
     },
     {
       label: "In systems projects",
@@ -94,19 +94,19 @@ export const hero = {
 };
 
 export const about = {
-  heading: "At work, automation. In projects, backend systems.",
+  heading: "At work, business applications and automation. In projects, backend systems.",
   paragraphs: [
-    "Most of my full-time experience is in internal tools and workflow automation. I do not try to blur that into backend systems experience. The backend and systems case in this portfolio comes mainly from graduate projects, public repos, and research.",
-    "I keep coming back to systems where state, coordination, queues, retrieval, or data flow are the parts that make the engineering interesting.",
+    "My full-time experience includes designing and deploying internal business applications, workflow automations, dashboards, and reporting flows. That work covers Power Apps, Power Automate, Power BI, SharePoint, Jira-centered process support, documentation, and stakeholder-driven delivery across Agile teams.",
+    "I keep the backend and distributed-systems case separate rather than overstating it, but the throughline is the same: taking messy business or technical processes and turning them into software with clear workflows, data flow, and usable interfaces.",
   ],
   columns: [
     {
       title: "At work",
       items: [
-        "Internal tools and workflow automation",
-        "Software delivery inside Agile teams",
-        "Documentation, standards, and implementation support",
-        "Mentoring during feature work",
+        "Power Apps application design and deployment",
+        "Power Automate workflow and approval automation",
+        "Power BI reporting, dashboards, and process visibility",
+        "SharePoint, Jira, and stakeholder-driven solution delivery",
       ],
     },
     {
@@ -126,11 +126,14 @@ export const experience = [
     company: "Altisource",
     role: "Software Engineer",
     period: "Sept 2021 to Aug 2024",
-    summary: "Software engineering work on internal tools, workflow automation, and delivery standards inside Agile teams.",
+    summary:
+      "Designed, developed, deployed, and supported internal business applications, workflow automations, dashboards, and process integrations using Microsoft Power Platform inside Agile teams.",
     bullets: [
-      "Developed 12 internal tools using Microsoft Power Platform to automate tasks and improve team efficiency.",
-      "Worked in Agile teams and maintained project documentation along with code and workflow standards.",
-      "Led and mentored small groups during feature implementation and workflow design.",
+      "Designed and delivered 12 internal applications using Microsoft Power Apps and related Power Platform services to improve team workflows, reduce manual effort, and support day-to-day operations.",
+      "Built workflow automations and approval processes with Power Automate, including process support tied to SharePoint, Jira, and other internal data sources.",
+      "Created user-focused interfaces and reporting views with Power Apps and Power BI, balancing usability, process requirements, and operational visibility for business stakeholders.",
+      "Worked directly with stakeholders to gather requirements, translate loosely defined business processes into working solutions, and provide documentation, support, troubleshooting, and iterative enhancements after deployment.",
+      "Contributed within Agile teams while also mentoring smaller groups during feature implementation, workflow design, and delivery standardization.",
     ],
   },
   {
@@ -322,7 +325,7 @@ export const implementationNotes = [
   {
     title: "What comes from work vs projects",
     body:
-      "My full-time work is real software engineering experience in internal tools and automation, but it is not where I make the backend-systems case. That part comes from the project work above.",
+      "My full-time work is hands-on application engineering: Power Apps, Power Automate, Power BI, workflow automation, reporting, and business-process integrations. The featured projects above are where queues, distributed coordination, and retrieval pipelines are most visible.",
     projects: ["Altisource", "RideShare Application", "GraphAnalytics"],
   },
 ];
@@ -345,8 +348,8 @@ export const toolkit = [
     detail: "FAISS, pgvector, SentenceTransformers, Pandas, NumPy, Scikit-learn, TensorFlow, Keras, PyTorch, CNNs, RNNs, data visualization, statistical analysis",
   },
   {
-    title: "Application and automation",
-    detail: "Microsoft Power Platform, SharePoint Online, UiPath Studio, Talend, OCR technology, Microsoft Azure",
+    title: "Power Platform and enterprise automation",
+    detail: "Microsoft Power Platform, Power Apps, Power Automate, Power BI, Power Fx, SharePoint Online, Jira workflow support, Confluence, Microsoft Azure, SQL, APIs, data modeling, UiPath Studio, Talend, OCR technology",
   },
 ];
 
