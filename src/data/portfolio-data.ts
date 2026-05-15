@@ -86,7 +86,7 @@ export const hero = {
     },
   ],
   ctas: [
-    { label: "Resume", href: "/resume/namana-kanchan-resume.pdf" },
+    { label: "Resume", href: siteMeta.resumeUrl },
     { label: "GitHub", href: "https://github.com/Namana-97" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/namana-kanchan/" },
     { label: "Contact", href: "mailto:nnolas76@asu.edu" },
@@ -412,7 +412,7 @@ export const contactLinks = [
   { label: "Email", href: "mailto:nnolas76@asu.edu" },
   { label: "GitHub", href: "https://github.com/Namana-97" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/namana-kanchan/" },
-  { label: "Resume", href: "/resume/namana-kanchan-resume.pdf" },
+  { label: "Resume", href: siteMeta.resumeUrl },
 ];
 
 export function getProjectLinks(project: ProjectRecord): ProjectLink[] {
